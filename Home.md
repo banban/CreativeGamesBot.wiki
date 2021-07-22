@@ -16,8 +16,8 @@ There are 2 play modes:
 
 We do not have HTML5 mode yet, so we just mockup and randomly redirect your request to one of many existing HTML5 crypto games. If you play the game in the group, you may be surprised to see that "Play" button redirects to different ones. Please do not be confused, it is part of the game plan (random factor). But when you play directly it starts the game immediately.
 
-Potentially, our solution can host multiple games, like a box. You can see more details in [in the bot code](https://github.com/banban/CreativeGamesBot/blob/main/bot1.py) in the section named "#list of games to play randomly"
-By the way, we have an "easter egg game" inside of our bot if you type **/shuffle** command.
+Potentially, our solution can host multiple games, like a box. You can see more details in [in the bot code](https://github.com/banban/CreativeGamesBot/blob/main/bot1.py) in the section named **#list of games to play randomly**.
+By the way, we have an "easter egg game" inside of our bot. You can find it if you type **/shuffle** command.
 Any moment you can type **/help** command to get more instructions.
 
 At the moment our bot serves only 1 game - **MinerVsTrader**.
@@ -26,4 +26,3 @@ There are some rules behind the scene:
 * Trader generates transactions in the blockchain and chooses which Miner will process them.
 * Miner promotes commission rates for Traders, process transactions, and collect coins commission. Miner has to build farms to process transactions. Miners compete with other Miners for every Trader's transaction.
 * The winner is the player with maximum coins collected and scored.
-
