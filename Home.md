@@ -2,7 +2,7 @@ Welcome to the **CreativeGamesBot** wiki!
 Our game is named **World of Crypto**. It is based on the following assumptions:
 * It is about cryptocurrencies. It is not real, but a close simulation
 * [Telegram](https://telegram.org/apps) is a platform to play the game.
-* The game can be launched in different modes:
+* The game can be accessed and launched in different modes:
 > * [directly](https://t.me/WorldOfCryptoCurrencyBot) in the bot chat, where only one user can play and see her score.
 > * [promoted deep link](https://t.me/WorldOfCryptoCurrencyBot?game=MinerVsTrader) (bot vs player). Sending the game to one of the user groups. In this case, you build your audience. Scores displayed are applicable for that group only.
 > * also, you can join the existing group which we have created for all. Use this group invitation to [join that group](https://t.me/joinchat/Y6cIEu03V1Y0YjRl)  and play. Players within that group can play many games (not only ours). Scores displayed are applicable for that group only.
@@ -11,7 +11,7 @@ _Our mission is to raise people's awareness about cryptocurrency in-game manner.
 
 There are 2 play modes:
 * HTML5 game. The player is redirected outside Telegram to an external HTML5 game responsible to collect user scores and send back to the game
-* Bot session, where the player interacts with bot directly in WorldOfCryptoCurrencyBot channel it start immediatly.
+* Bot session, where the player interacts with bot directly in WorldOfCryptoCurrencyBot channel it start immediately.
 
 We do not have HTML5 mode yet, so we just mockup and randomly redirect your request to one of many existing HTML5 crypto games. If you play the game in the group, you may be surprised to see that "Play" button redirects to different ones. Please do not be confused, it is part of the game plan (random factor). But when you play directly it starts the game immediately.
 
