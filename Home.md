@@ -28,5 +28,15 @@ There are some rules behind the scene:
 * Miner promotes commission rates for Traders, process transactions, and collect coins commission. Miner has to build farms to process transactions. Miners compete with other Miners for every Trader's transaction.
 * The winner is the player with maximum coins collected and scored.
 
+How it looks for one player:
+
 ![](https://github.com/banban/CreativeGamesBot/blob/main/game_sample.PNG)
+
+How it looks in group with many games:
+
+![](https://github.com/banban/CreativeGamesBot/blob/main/game_sample_in_group2.PNG)
+
+How results of the game in group look like
+
+![](https://github.com/banban/CreativeGamesBot/blob/main/game_sample_in_group.PNG)
 
