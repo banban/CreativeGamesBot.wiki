@@ -1,7 +1,7 @@
 Welcome to the **CreativeGamesBot** wiki!
 Our game is named **World of Crypto**. It is based on the following assumptions:
 * It is about cryptocurrencies. It is not real, but a close simulation
-* [Telegram](https://telegram.org/apps) is a platform to play the game.
+* [Telegram](https://telegram.org/apps) is a platform to play the game. For more details read how Telegram game platform [works](https://core.telegram.org/bots/games)
 * The game can be accessed and launched in different modes:
 > * [directly](https://t.me/WorldOfCryptoCurrencyBot) in the bot chat, where only one user can play and see her score.
 > * [promoted deep link](https://t.me/WorldOfCryptoCurrencyBot?game=MinerVsTrader) (bot vs player). Sending the game to one of the user groups. In this case, you build your audience. Scores displayed are applicable for that group only.
@@ -27,3 +27,4 @@ There are some rules behind the scene:
 * The winner is the player with maximum coins collected and scored.
 
 ![](https://github.com/banban/CreativeGamesBot/blob/main/game_sample.PNG)
+
