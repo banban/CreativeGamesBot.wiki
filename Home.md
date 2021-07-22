@@ -3,10 +3,9 @@ Our game is named **World of Crypto**. It is based on the following assumptions:
 * It is about cryptocurrencies. It is not real, but a close simulation
 * [Telegram](https://telegram.org/apps) is a platform to play the game.
 * The game can be launched in different modes:
-> * [directly](https://t.me/WorldOfCryptoCurrencyBot)  in the bot chat
-> * [promoted deep link](https://t.me/WorldOfCryptoCurrencyBot?game=MinerVsTrader) (bot vs player)
-> * sending [the game to one of the user groups](https://t.me/WorldOfCryptoCurrencyBot?game=MinerVsTrader)in any user group by sending the game to that group, here is the link.
-> * also, you can join the existing group which we have created for that reason [join that group and play](https://t.me/joinchat/Y6cIEu03V1Y0YjRl). Players within a group can play many games. Scores displayed are applicable for that group only.
+> * [directly](https://t.me/WorldOfCryptoCurrencyBot) in the bot chat, where only one user can play and see her score.
+> * [promoted deep link](https://t.me/WorldOfCryptoCurrencyBot?game=MinerVsTrader) (bot vs player). Sending the game to one of the user groups. In this case, you build your audience. Scores displayed are applicable for that group only.
+> * also, you can join the existing group which we have created for all. Use this group invitation to [join that group](https://t.me/joinchat/Y6cIEu03V1Y0YjRl)  and play. Players within that group can play many games (not only ours). Scores displayed are applicable for that group only.
 
 _Our mission is to raise people's awareness about cryptocurrency in-game manner._ We mix real marketplaces references with simulated ones.
 
