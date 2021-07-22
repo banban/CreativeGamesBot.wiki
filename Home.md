@@ -3,12 +3,20 @@ Our game is named **World of Crypto**. It is based on the following assumptions:
 * it is about cryptocurrencies 
 * It is not real, but a close simulation
 * [Telegram](https://telegram.org/apps) is a platform to play the game.
-* The game can be played in different modes:
-> * [directly](https://t.me/WorldOfCryptoCurrencyBot?game=MinerVsTrader) (bot vs player)
-> * Or can be played indirectly in any user group by sending the game to that group, here is the [link to send the game to your group](https://t.me/WorldOfCryptoCurrencyBot?game=MinerVsTrader).
-> * Also, you can join the existing group which we have created for that reason [join that group and play](https://t.me/joinchat/Y6cIEu03V1Y0YjRl)
+* The game can be launched in different modes:
+> * [directly](https://t.me/WorldOfCryptoCurrencyBot) (bot vs player)
+> * [promoted deep link](https://t.me/WorldOfCryptoCurrencyBot?game=MinerVsTrader) (bot vs player)
+> * in any user group by sending the game to that group, here is the link sending [the game to one of your group](https://t.me/WorldOfCryptoCurrencyBot?game=MinerVsTrader).
+> * also, you can join the existing group which we have created for that reason [join that group and play](https://t.me/joinchat/Y6cIEu03V1Y0YjRl)
 
-_Our mission is to raise people's awareness about cryptocurrency in game manner._
+_Our mission is to raise people's awareness about cryptocurrency in-game manner._
+
+There are 2 play modes:
+* HTML5 game. The player is redirected outside Telegram to an external HTML5 game responsible to collect user scores and send back to the game
+* Bot session, where player interact with bot directly
+
+We do not have HTML5 mode yet, so we just a mockup and randomly send your request to one of many games. If you play the game in the group, you may be surprised to see that play button redirects to different ones. Please do not be confused, it is part of the game named shuffle. 
+By the way, we have an easter egg game inside of our game.
 
 There are some rules behind the scene:
 * Player has to choose a role: Miner or Trader
