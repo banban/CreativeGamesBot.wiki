@@ -22,6 +22,6 @@ There are some rules behind the scene:
 * Miner promotes commission rates for Traders, process transactions, and collect coins commission. Miner has to build farms to process transactions. Miners compete with other Miners for every Trader's transaction.
 * The winner is the player with maximum coins collected and scored.
 
-Potentially, **CreativeGamesBot** can host multiple games.
+Potentially, our solution can host multiple games, like a box. But at this moment we have one game only. You can see more details in [in the bot code](https://github.com/banban/CreativeGamesBot/blob/main/bot1.py) in section named "#list of games to play randomly"
 By the way, we have an easter egg game inside of our bot if you type **/shuffle** command.
 Any moment you can type **/help** command to get more instructions.
