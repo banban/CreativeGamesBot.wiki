@@ -25,3 +25,5 @@ There are some rules behind the scene:
 * Trader generates transactions in the blockchain and chooses which Miner will process them.
 * Miner promotes commission rates for Traders, process transactions, and collect coins commission. Miner has to build farms to process transactions. Miners compete with other Miners for every Trader's transaction.
 * The winner is the player with maximum coins collected and scored.
+
+![](https://github.com/banban/CreativeGamesBot/blob/main/game_sample.PNG)
