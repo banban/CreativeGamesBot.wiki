@@ -3,7 +3,8 @@ Our game is based on the following assumptions:
 * it is about cryptocurrencies 
 * It is not real, but a close simulation
 * Telegram is a platform to play the game.
-* The game can be played [directly](https://t.me/WorldOfCryptoCurrencyBot?game=MinerVsTrader) (bot vs player), or in any user group, here is an example group where you can [join and play](https://t.me/joinchat/Y6cIEu03V1Y0YjRl)
+* The game can be played [directly](https://t.me/WorldOfCryptoCurrencyBot?game=MinerVsTrader) (bot vs player), or indirectly in any user group by sending the game to that group [here is link to send the game to your group](https://t.me/WorldOfCryptoCurrencyBot?game=MinerVsTrader).
+* Also, you can join existing group we have created for that reason[join and play](https://t.me/joinchat/Y6cIEu03V1Y0YjRl)
 
 
 There are some rules behind the scene:
