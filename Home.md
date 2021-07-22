@@ -1,7 +1,6 @@
-Welcome to the CreativeGamesBot wiki!
+Welcome to the **CreativeGamesBot** wiki!
 Our game is named **World of Crypto**. It is based on the following assumptions:
-* it is about cryptocurrencies 
-* It is not real, but a close simulation
+* It is about cryptocurrencies. It is not real, but a close simulation
 * [Telegram](https://telegram.org/apps) is a platform to play the game.
 * The game can be launched in different modes:
 > * [directly](https://t.me/WorldOfCryptoCurrencyBot)  in the bot chat
@@ -16,7 +15,6 @@ There are 2 play modes:
 * Bot session, where player interact with bot directly
 
 We do not have HTML5 mode yet, so we just a mockup and randomly send your request to one of many games. If you play the game in the group, you may be surprised to see that play button redirects to different ones. Please do not be confused, it is part of the game named shuffle. 
-By the way, we have an easter egg game inside of our game.
 
 There are some rules behind the scene:
 * Player has to choose a role: Miner or Trader
@@ -24,3 +22,5 @@ There are some rules behind the scene:
 * Miner promotes commission rates for Traders, process transactions, and collect coins commission. Miner has to build farms to process transactions.
 * The winner is the player with maximum coins collected and scored.
 
+Potentially, **CreativeGamesBot** can host multiple games.
+By the way, we have an easter egg game inside of our bot if you type /shuffle command.
