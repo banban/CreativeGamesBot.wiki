@@ -12,9 +12,9 @@ _Our mission is to raise people's awareness about cryptocurrency in-game manner.
 
 There are 2 play modes:
 * HTML5 game. The player is redirected outside Telegram to an external HTML5 game responsible to collect user scores and send back to the game
-* Bot session, where player interact with bot directly
+* Bot session, where player interacts with bot directly in WorldOfCryptoCurrencyBot channel it start immediatly.
 
-We do not have HTML5 mode yet, so we just a mockup and randomly send your request to one of many games. If you play the game in the group, you may be surprised to see that play button redirects to different ones. Please do not be confused, it is part of the game (random factor). 
+We do not have HTML5 mode yet, so we just mockup and randomly redirect your request to one of many existing HTML5 crypto games. If you play the game in the group, you may be surprised to see that "Play" button redirects to different ones. Please do not be confused, it is part of the game plan (random factor). But when you play directly in 
 
 There are some rules behind the scene:
 * Player has to choose a role: Miner or Trader
