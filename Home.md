@@ -23,4 +23,5 @@ There are some rules behind the scene:
 * The winner is the player with maximum coins collected and scored.
 
 Potentially, **CreativeGamesBot** can host multiple games.
-By the way, we have an easter egg game inside of our bot if you type /shuffle command.
+By the way, we have an easter egg game inside of our bot if you type **/shuffle** command.
+Any moment you can type **/help** command to get more instructions.
