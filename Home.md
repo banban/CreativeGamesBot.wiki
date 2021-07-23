@@ -1,7 +1,7 @@
 Welcome to the **CreativeGamesBot** wiki!
 
 # Our game is named **"World of Crypto"** 
-Our mission is to raise people's awareness about cryptocurrency in-game manner.
+Our mission is to raise awareness about cryptocurrency in-game manner.
 We mix real cryptocurrency marketplace references with fake(simulated) ones. It is based on the following assumptions:
 * It is about cryptocurrencies. It is not real, but a close to real simulation
 * [Telegram](https://telegram.org/apps) is a platform to play the game. For more details how Telegram game platform [works](https://core.telegram.org/bots/games)
