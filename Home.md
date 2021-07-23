@@ -1,6 +1,6 @@
 Welcome to the **CreativeGamesBot** wiki!
 
-# Our game is named **World of Crypto**. 
+# Our game is named **"World of Crypto"** 
 Our mission is to raise people's awareness about cryptocurrency in-game manner.
 We mix real cryptocurrency marketplace references with fake(simulated) ones. It is based on the following assumptions:
 * It is about cryptocurrencies. It is not real, but a close to real simulation
